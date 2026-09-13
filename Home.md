@@ -8,8 +8,11 @@ duplicar contenido entre ellos.
 
 ## Páginas
 
+- [QA — Pruebas unitarias](https://github.com/Ryusse/reservaya-frontend/pull/25) — Vitest, 20 tests (adapters, schemas, roles)
 - [QA — Pruebas integrales](QA-Pruebas-Integrales) — front + API juntos, HT-01/HU01/HU02/HU03
 - [QA — Pruebas de estrés](QA-Pruebas-de-Estres) — carga concurrente sobre la API (APF1 §9.1.7.3)
+- [QA — Pruebas de configuración](QA-Pruebas-de-Configuracion) — entornos y variables, backend + frontend (APF1 §9.1.7.4)
+- [QA — Pruebas de rendimiento](QA-Pruebas-de-Rendimiento) — tiempos de respuesta, backend + frontend (APF1 §9.1.7.5)
 - [Arquitectura del sistema](Arquitectura) — diagramas de despliegue, clases y componentes
 
 ## Documentación que sigue viviendo en cada repo (no aquí)
